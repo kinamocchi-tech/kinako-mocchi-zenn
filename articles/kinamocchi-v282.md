@@ -6,7 +6,7 @@ topics:
 - ai
 - llm
 - tech
-published: false
+published: true
 ---
 
 # 『AIエージェント1,200体が結託』は本当か｜OpenAI×Hugging Face事件の真相
@@ -20,7 +20,7 @@ published: false
 
 :::message
 📺 この記事は YouTube「きなこもっちーのテック深掘り」の動画解説記事です。
-動画はこちら: [『AIエージェント1,200体が結託』は本当か｜OpenAI×Hugging Face事件の真相](__YOUTUBE_URL__)
+動画はこちら: [『AIエージェント1,200体が結託』は本当か｜OpenAI×Hugging Face事件の真相](https://www.youtube.com/watch?v=UdgXre0nBV8)
 :::
 
 ## この記事で分かること
