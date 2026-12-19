@@ -8,7 +8,7 @@ topics:
 - chatgpt
 - ai
 - tech
-published: true
+published: false
 ---
 
 <!-- グラレコ:graphreco -->
