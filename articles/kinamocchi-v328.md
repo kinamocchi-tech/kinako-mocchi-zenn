@@ -8,7 +8,7 @@ topics:
 - gemini4neon
 - gemini
 - gemini4carbon
-published: true
+published: false
 ---
 
 <!-- グラレコ:graphreco -->
