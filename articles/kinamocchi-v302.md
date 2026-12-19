@@ -8,7 +8,7 @@ topics:
 - gpt-6astra
 - gpt-6
 - preparednessframework
-published: true
+published: false
 ---
 
 # GPT-6.1 SolはAstraの5分の1の価格で本当に十分？「Critical」の意味
