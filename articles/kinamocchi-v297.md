@@ -8,7 +8,7 @@ topics:
 - claude
 - crispr
 - aiforscience
-published: true
+published: false
 ---
 
 # Claudeが「新しい遺伝子編集」を発見？見出しの裏で本当に起きていたこと
