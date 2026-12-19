@@ -8,7 +8,7 @@ topics:
 - openaidots
 - dots
 - devday2026
-published: true
+published: false
 ---
 
 # OpenAI dotsに何を任せていい？24時間働くAIの“任せる範囲”の決め方
