@@ -8,7 +8,7 @@ topics:
 - microsoftcopilotharness
 - microsoftfoundry
 - foundryagentservice
-published: true
+published: false
 ---
 
 <!-- グラレコ:graphreco -->
