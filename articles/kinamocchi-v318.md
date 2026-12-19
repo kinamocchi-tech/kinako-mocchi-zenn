@@ -8,7 +8,7 @@ topics:
 - geminiomni
 - geminiapi
 - googlecloud
-published: true
+published: false
 ---
 
 # Gemini Omni 1.2 Flashは15秒・3割安に。1.1から乗り換える前の判断の目安
