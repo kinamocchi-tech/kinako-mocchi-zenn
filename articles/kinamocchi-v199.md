@@ -8,7 +8,7 @@ topics:
 - progressivedisclosure
 - prompt-engineering
 - ai
-published: true
+published: false
 ---
 
 # AIのスキルは「書いたら終わり」じゃない — 自分で失敗を拾って育つ仕組みを徹底解説

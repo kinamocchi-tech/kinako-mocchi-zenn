@@ -6,7 +6,7 @@ topics:
 - ai
 - llm
 - tech
-published: true
+published: false
 ---
 
 # 「SWE-bench合格」は信じるな――AIベンチマーク汚染の正体

@@ -8,7 +8,7 @@ topics:
 - mcpevents
 - mcp
 - chatgpt
-published: true
+published: false
 ---
 
 # AIが話しかける前に動き出す？ChatGPT『MCP Events』の仕組みと“合鍵”の落とし穴

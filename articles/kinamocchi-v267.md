@@ -8,7 +8,7 @@ topics:
 - ollama
 - vllm
 - lmstudio
-published: true
+published: false
 ---
 
 # 同じGPUで20倍差！ローカルLLMは「無料」より「選び方」だった
