@@ -11,6 +11,9 @@ topics:
 published: true
 ---
 
+<!-- グラレコ:graphreco -->
+![なぜローカルLLMは「電気代だけ」で済まないのか｜RTX 5090を3年で割ると月約2.4万円【解説記事】｜グラレコ要約](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V293/V293_graphreco.png)
+
 # なぜローカルLLMは「電気代だけ」で済まないのか｜RTX 5090を3年で割ると月約2.4万円
 
 > 🐹🦜 **この記事に登場する2匹**
