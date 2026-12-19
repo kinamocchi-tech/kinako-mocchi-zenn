@@ -6,7 +6,7 @@ topics:
 - ai
 - llm
 - tech
-published: true
+published: false
 ---
 
 # AIが30年の数学難問を解いた？証明した本人が「新しくない」と言う理由
