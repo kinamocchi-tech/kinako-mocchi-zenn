@@ -8,7 +8,7 @@ topics:
 - terra
 - computeruse
 - gpt-6astra
-published: true
+published: false
 ---
 
 # GPT-6.1 Terra登場。半額の画面操作AIで何を任せる？Luna・Sol・Astraの選び方
