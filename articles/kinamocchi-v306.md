@@ -6,7 +6,7 @@ topics:
 - ai
 - llm
 - tech
-published: true
+published: false
 ---
 
 # 「署名付き」でも安全じゃない？｜AIアシスタントの設定ファイルが悪用され得る理由
