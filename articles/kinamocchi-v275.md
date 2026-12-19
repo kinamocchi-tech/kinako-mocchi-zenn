@@ -8,7 +8,7 @@ topics:
 - ai
 - llm
 - tech
-published: true
+published: false
 ---
 
 # Claudeに『見えない透かし』義務化——でも簡単に消せるらしい
