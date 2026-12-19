@@ -8,7 +8,7 @@ topics:
 - php
 - php2shell
 - cve-2026-109618
-published: true
+published: false
 ---
 
 <!-- グラレコ:graphreco -->
