@@ -8,7 +8,7 @@ topics:
 - githubcopilot
 - copilotcodereview
 - github
-published: true
+published: false
 ---
 
 # AIがPRを大量に作る時代、承認は誰がやる？Copilot承認の確認3点
