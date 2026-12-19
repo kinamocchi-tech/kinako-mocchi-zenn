@@ -8,7 +8,7 @@ topics:
 - gemini
 - geminiapi
 - toolretrieval
-published: true
+published: false
 ---
 
 # Gemini APIのツール定義は後から読める。Tool Retrieval（preview）解説
