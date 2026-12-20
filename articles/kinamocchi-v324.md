@@ -6,7 +6,7 @@ topics:
 - ai
 - llm
 - tech
-published: true
+published: false
 ---
 
 # Gemini 4 Carbonはいつ使える？Googleが最強と呼ぶモデルの段階公開と12月の値上げ
