@@ -20,7 +20,7 @@ published: true
 
 :::message
 📺 この記事は YouTube「きなこもっちーのテック深掘り」の動画解説記事です。
-動画はこちら: [Claude無料版がOpus 4.8超え？課金が必要になる本当の境界線](__YOUTUBE_URL__)
+動画はこちら: [Claude無料版がOpus 4.8超え？課金が必要になる本当の境界線](https://youtu.be/VFXmR44zuDg)
 :::
 
 ## この記事で分かること
