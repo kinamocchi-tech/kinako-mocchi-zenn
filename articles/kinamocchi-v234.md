@@ -20,7 +20,7 @@ published: true
 
 :::message
 📺 この記事は YouTube「きなこもっちーのテック深掘り」の動画解説記事です。
-動画はこちら: [「月$39でClaude使い放題」は誤解だった――GitHub Copilotクレジット制のリアル](__YOUTUBE_URL__)
+動画はこちら: [「月$39でClaude使い放題」は誤解だった――GitHub Copilotクレジット制のリアル](https://youtu.be/5x5aI62DXCk)
 :::
 
 ## この記事で分かること
