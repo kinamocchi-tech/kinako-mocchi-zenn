@@ -20,7 +20,7 @@ published: true
 
 :::message
 📺 この記事は YouTube「きなこもっちーのテック深掘り」の動画解説記事です。
-動画はこちら: [OpenAI自社チップJalapeñoは「脱却」じゃなく「分散」だった](__YOUTUBE_URL__)
+動画はこちら: [OpenAI自社チップJalapeñoは「脱却」じゃなく「分散」だった](https://youtu.be/iGQA1D7KcGc)
 :::
 
 ## この記事で分かること
