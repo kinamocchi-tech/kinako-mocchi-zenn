@@ -20,7 +20,7 @@ published: true
 
 :::message
 📺 この記事は YouTube「きなこもっちーのテック深掘り」の動画解説記事です。
-動画はこちら: [Gemini 3.5 Pro見送りは戦略じゃなかった？新型3モデルの正体](__YOUTUBE_URL__)
+動画はこちら: [Gemini 3.5 Pro見送りは戦略じゃなかった？新型3モデルの正体](https://youtu.be/ibqXe-b1YMA)
 :::
 
 ## この記事で分かること
