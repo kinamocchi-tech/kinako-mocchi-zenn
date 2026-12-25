@@ -8,7 +8,7 @@ topics:
 - codex
 - auto-review
 - chatgpt
-published: false
+published: true
 ---
 
 # AIの「これ実行していい？」を別のAIに任せていい？｜Codex Auto-review
