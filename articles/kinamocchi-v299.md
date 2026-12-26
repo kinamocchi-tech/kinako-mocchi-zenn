@@ -12,7 +12,7 @@ published: true
 ---
 
 <!-- グラレコ:graphreco -->
-![なぜ競合3社はAIの安全基準で手を組むのか｜まだ発表されていない新団体案【解説記事】｜グラレコ要約](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V299/V299_graphreco.png)
+![なぜ競合3社はAIの安全基準で手を組むのか｜まだ発表されていない新団体案【解説記事】｜グラレコ要約](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V299/V299_graphreco.png?v=2)
 
 # なぜ競合3社はAIの安全基準で手を組むのか｜まだ発表されていない新団体案
 
