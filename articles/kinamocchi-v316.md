@@ -11,6 +11,9 @@ topics:
 published: true
 ---
 
+<!-- グラレコ:graphreco -->
+![Copilot・Claude Code・Cursor、月いくらかかる？用途別の選び方【解説記事】｜グラレコ要約](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V316/V316_graphreco.png)
+
 # Copilot・Claude Code・Cursorは使い放題？追加料金がかかる本当の境界線
 
 > 🐹🦜 **この記事に登場する2匹**
