@@ -11,6 +11,9 @@ topics:
 published: true
 ---
 
+<!-- グラレコ:graphreco -->
+![Claude Desktopの端末情報収集、対象は10%未満で停止済み。それでも更新は必要？【解説記事】｜グラレコ要約](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V354/V354_graphreco.png)
+
 # Claude Desktopの端末情報収集、対象は10%未満で停止済み。それでも更新は必要？
 
 > 🐹🦜 **この記事に登場する2匹**
