@@ -66,6 +66,11 @@ published: true
 - 🦜 きなこ：上には、月100ドルのMaxと、月200ドルのUltraもあるの
 ![2段の枠の図: 上段「5時間ごとの枠」、下段「1週間ごとの枠」](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V319/030.png)
 - 🦜 きなこ：ProとMaxで使える量は、5時間ごとの枠と、1週間ごとの枠の、2段で決まるんだよ
+- 🐹 もっちー：Codexは？ ChatGPTなら、無料プランがあるよね
+- 🦜 きなこ：公式の料金ページには、CodexはFreeからEnterpriseまで、ChatGPTの全プランに含まれるって書いてあるの
+- 🐹 もっちー：やった！ じゃあ、Codex CLIはタダだね！
+- 🦜 きなこ：待って。FreeとGoの欄にあるのは、デスクトップアプリだけなの。CLIがはっきり書いてあるのは、月20ドルのPlusからなんだよ
+- 🦜 きなこ：だから、無料プランでCodex CLIまで使えるかは、公式では確認できてないの
 
 ## Gemini CLI から移るときの注意
 
@@ -77,6 +82,9 @@ published: true
 - 🐹 もっちー：じゃあ、Gemini CLIを使い続けられる人は、いないの？
 ![振り分け図: 左「使い続けられる」= 有料の Gemini API キー / Gemini Enterprise Agent Platform API キー、右「Antigravity CLI へ」= 個人アカウント](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V319/050.png)
 - 🦜 きなこ：いるよ。有料のGemini APIキーと、Gemini Enterprise Agent PlatformのAPIキーなら、今のところ使い続けられるの
+- 🦜 きなこ：会社向けのGemini Code Assist StandardやEnterprise、Google Cloud経由の利用も続くよ。終わりの日付は書かれてないの
+- 🐹 もっちー：ほら、APIキーなら大丈夫じゃん！
+- 🦜 きなこ：よく見て。公式が書いてるのは『有料の』APIキーなの。無料のAPIキーが続くかどうかは、公式の発表には書かれてないんだよ
 
 ## 用途別、どれから始める？
 
@@ -95,6 +103,8 @@ published: true
 - 🦜 きなこ：使える量の枠も請求も、サブスクごとに別々なの。3つ契約したら、3つ分払うことになるんだよ
 - 🐹 もっちー：おやつ代が3袋ぶん消えるなんて、ほお袋に穴が開いたみたいだよ……
 - 🦜 きなこ：だから、まずは1本で十分なの。保存用に、確かめることを3つにまとめておくね
+- 🦜 きなこ：1つ目は、いま入ってるサブスク。2つ目は、Gemini CLIのログイン方法。有料のAPIキーや会社向けの契約は続くけど、個人アカウントはAntigravity CLIへの移行の対象なんだよ
+- 🦜 きなこ：3つ目は、Claude Codeを使うなら、ANTHROPIC_API_KEYが入ってないか。/statusで確かめられるよ
 - 🦜 きなこ：Antigravity CLIのプラグインには、スキルやフックをまとめて入れられるの。中身の作り方は、いつか深掘りしたいね
 
 ---
