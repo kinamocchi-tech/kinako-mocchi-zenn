@@ -11,6 +11,9 @@ topics:
 published: true
 ---
 
+<!-- グラレコ:graphreco -->
+![Claude Code・Codex含む3つのCLI、今のサブスクで選ぶなら【解説記事】｜グラレコ要約](https://pub-2687e67855c941a0a1a9e1ad51ffc967.r2.dev/images/V319/V319_graphreco.png)
+
 # Claude Code・Codex含む3つのCLI、今のサブスクで選ぶなら
 
 > 🐹🦜 **この記事に登場する2匹**
